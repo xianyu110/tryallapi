@@ -1,6 +1,8 @@
 # TryAllAPI
 
-**OpenAI-compatible multi-model API gateway** — one base URL, 300+ models (GPT, Claude, Gemini, DeepSeek, Grok, Qwen, Kimi, and more).
+**OpenAI-compatible multi-model API gateway** — one base URL, 300+ models (GPT, Claude, Gemini, DeepSeek, Grok, Qwen, Kimi, GPT Image 2.6, and more).
+
+_Refreshed: 2026-11-05 (Asia/Shanghai)._
 
 | | |
 |---|---|
@@ -18,10 +20,10 @@
 
 ## What it is
 
-TryAllAPI (on-site brand: MomoAPI / momoAPIPro) is a pay-as-you-go AI API aggregation platform:
+TryAllAPI is a pay-as-you-go AI API aggregation platform:
 
 - **One endpoint for many providers** — switch models by name; keep the same base URL and API key.
-- **300+ models** — text, image, video, and music models from major vendors (catalog size changes; check the model plaza).
+- **300+ models** — text, image (incl. GPT Image 2.6 Flare / Sunburst), video, and music models from major vendors (catalog size changes; check the model plaza / pricing).
 - **OpenAI-compatible** — drop-in for the official OpenAI SDK and most tools that speak `/v1`.
 - **USD pay-as-you-go** — top up from a low minimum; balance does not expire (see site for current terms).
 
