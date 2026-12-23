@@ -1,5 +1,7 @@
 # TryAllAPI
 
+**English** | [简体中文](./README.zh-CN.md) | [繁體中文](./README.zh-TW.md) | [日本語](./README.ja.md) | [한국어](./README.ko.md)
+
 **OpenAI-compatible multi-model API gateway** — one base URL, 300+ models (GPT, Claude, Gemini, DeepSeek, Grok, Qwen, Kimi, GPT Image 2.6, and more).
 
 _Refreshed: 2026-11-05 (Asia/Shanghai)._
@@ -13,7 +15,7 @@ _Refreshed: 2026-11-05 (Asia/Shanghai)._
 | **Docs** | [https://docs.tryallapi.com](https://docs.tryallapi.com/) |
 | **Verified model hub (CN)** | [https://xianyu110.github.io/tryallapi-hub/](https://xianyu110.github.io/tryallapi-hub/) |
 | **API reference (Apifox)** | [https://5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn) |
-| **Contact** | [提交联系表单 / Contact form](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml) |
+| **Contact** | [Contact form](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml) |
 
 > **Disclaimer:** TryAllAPI is a **third-party API aggregator**. It is **not** affiliated with, endorsed by, or an official product of OpenAI, Anthropic, Google, or any other model vendor. Model availability and prices change; always trust the live console and [pricing page](https://tryallapi.com/pricing).
 
