@@ -11,6 +11,7 @@ _Refreshed: 2026-11-05 (Asia/Shanghai)._
 | **Chat Completions** | `https://tryallapi.com/v1/chat/completions` |
 | **Pricing** | [https://tryallapi.com/pricing](https://tryallapi.com/pricing) |
 | **Docs** | [https://docs.tryallapi.com](https://docs.tryallapi.com/) |
+| **Verified model hub (CN)** | [https://xianyu110.github.io/tryallapi-hub/](https://xianyu110.github.io/tryallapi-hub/) |
 | **API reference (Apifox)** | [https://5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn) |
 | **Contact** | bgnwd15@gmail.com |
 
@@ -96,6 +97,7 @@ Billing is typically **official list price × group multiplier**, shown in **USD
 ## Docs & guides
 
 - Model call guides and price notes: [docs.tryallapi.com](https://docs.tryallapi.com/)
+- **Verified 278-model hub (Chinese, per-model articles + live screenshots):** [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)
 - OpenAPI / Apifox: [5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - News / updates: [tryallapi.com/news](https://tryallapi.com/news)
 
