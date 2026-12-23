@@ -1,0 +1,46 @@
+name: 联系表单 / Contact
+description: 技术支持、模型调用、账户充值或商务合作，请填写此表单
+title: "[联系] "
+labels:
+  - question
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢联系 TryAllAPI。提交后内容将以公开 Issue 形式展示，我们会尽快回复。
+        **请勿填写 API Key、密码、身份证等敏感信息。**
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 咨询类型
+      options:
+        - 技术支持 / 模型调用问题
+        - 账户与充值
+        - 商务合作 / 渠道
+        - 文档与站点反馈
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: contact
+    attributes:
+      label: 联系方式
+      description: 邮箱 / 微信 / QQ，方便我们回复你（会公开显示）
+      placeholder: name@example.com
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 详细说明
+      description: 描述你的问题或需求，如涉及具体模型请写明模型 ID
+      placeholder: 例如：调用 gpt-6.3-astra 返回 429，期望协助排查
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: 确认
+      options:
+        - label: 我已知悉此内容将公开显示在 GitHub Issue 中，且未包含任何敏感信息
+          required: true
