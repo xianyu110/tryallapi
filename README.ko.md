@@ -4,7 +4,7 @@
 
 **OpenAI 호환 멀티 모델 API 게이트웨이** — 하나의 Base URL로 300개 이상의 모델(GPT, Claude, Gemini, DeepSeek, Grok, Qwen, Kimi, GPT Image 2.6 등)을 사용할 수 있습니다.
 
-_갱신: 2026-11-05 (Asia/Shanghai)._
+_갱신: 2026-12-24 (Asia/Shanghai)._
 
 | | |
 |---|---|
@@ -29,6 +29,8 @@ TryAllAPI는 종량제 AI API 집계 플랫폼입니다:
 - **300개 이상의 모델** — 주요 업체의 텍스트, 이미지(GPT Image 2.6 Flare / Sunburst 포함), 비디오, 음악 모델을 제공합니다(카탈로그는 변동될 수 있으므로 모델 광장 / 요금 페이지에서 확인하세요).
 - **OpenAI 호환** — 공식 OpenAI SDK와 `/v1`을 사용하는 대부분의 도구에 그대로 적용할 수 있습니다.
 - **USD 종량제** — 소액부터 충전할 수 있으며 잔액은 만료되지 않습니다(최신 조건은 사이트를 확인하세요).
+- **해외 모델, 중국 본토에서 바로 사용(VPN·방화벽 우회 불필요)** — GPT, Claude, Gemini, Grok, Midjourney 등 해외 모델을 VPN / 프록시, 해외 신용카드, 해외 휴대폰 번호 없이 중국 내 네트워크에서 바로 호출할 수 있습니다. Base URL은 `https://tryallapi.com/v1`(국내 노드 `https://api.tryallapi.com/v1`).
+- **중국 국산 모델, 공식 가격의 약 1.5할** — Qwen, DeepSeek, Doubao, Kling, Kimi, GLM, MiniMax 등. 사이트의 "충전 1:1 달러 크레딧"(1위안 = 1달러) 기준으로 플랫폼 기본가는 공식 위안 가격의 약 15%(약 1.5할) 수준이며, 저배율 그룹 적용 시 약 1할까지 낮아집니다. 저렴하고 실속 있으며 안정적입니다.
 
 ---
 
