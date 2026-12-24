@@ -4,7 +4,7 @@
 
 **OpenAI 兼容的多模型 API 网关** —— 一个 Base URL，300+ 模型（GPT、Claude、Gemini、DeepSeek、Grok、Qwen、Kimi、GPT Image 2.6 等）。
 
-_更新于：2026-11-05（Asia/Shanghai）。_
+_更新于：2026-12-24（Asia/Shanghai）。_
 
 | | |
 |---|---|
@@ -29,6 +29,8 @@ TryAllAPI 是按量付费的 AI API 聚合平台：
 - **300+ 模型** —— 覆盖多家主流厂商的文本、图像（含 GPT Image 2.6 Flare / Sunburst）、视频与音乐模型（模型数量会变动，请以模型广场 / 价格页为准）。
 - **OpenAI 兼容** —— 可直接替换官方 OpenAI SDK，以及大多数使用 `/v1` 协议的工具。
 - **美元按量计费** —— 低门槛充值；余额不过期（以站点当前条款为准）。
+- **海外模型国内直连，免魔法、免翻墙** —— GPT、Claude、Gemini、Grok、Midjourney 等国外模型在国内网络可直接调用，无需 VPN / 代理、无需海外信用卡或海外手机号；入口 `https://tryallapi.com/v1`（国内节点 `https://api.tryallapi.com/v1`）。
+- **国产模型官方价约 1.5 折** —— Qwen、DeepSeek、豆包、可灵、Kimi、GLM、MiniMax 等：按官网「充值 1:1 对应美元」口径（1 元 = 1 美元额度），平台基准价折算约官方人民币价 15%（约 1.5 折）；支持低倍率分组时可低至约 1 折。便宜、实惠、稳定。
 
 ---
 
