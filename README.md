@@ -4,7 +4,7 @@
 
 **OpenAI-compatible multi-model API gateway** — one base URL, 300+ models (GPT, Claude, Gemini, DeepSeek, Grok, Qwen, Kimi, GPT Image 2.6, and more).
 
-_Refreshed: 2026-11-05 (Asia/Shanghai)._
+_Refreshed: 2026-12-24 (Asia/Shanghai)._
 
 | | |
 |---|---|
@@ -29,6 +29,8 @@ TryAllAPI is a pay-as-you-go AI API aggregation platform:
 - **300+ models** — text, image (incl. GPT Image 2.6 Flare / Sunburst), video, and music models from major vendors (catalog size changes; check the model plaza / pricing).
 - **OpenAI-compatible** — drop-in for the official OpenAI SDK and most tools that speak `/v1`.
 - **USD pay-as-you-go** — top up from a low minimum; balance does not expire (see site for current terms).
+- **Overseas models work directly from mainland China — no VPN, no Great Firewall workarounds** — GPT, Claude, Gemini, Grok, Midjourney and more are reachable on a normal Chinese network; no VPN / proxy, overseas credit card or overseas phone number required. Use `https://tryallapi.com/v1` (domestic node `https://api.tryallapi.com/v1`).
+- **Domestic models at roughly 15% of official list price (~1.5折)** — Qwen, DeepSeek, Doubao, Kling, Kimi, GLM, MiniMax and more: under the site's 1:1 top-up basis (¥1 = $1 credit), platform base prices work out to about 15% of official CNY prices; eligible low-ratio groups can go down to ~10% (~1折). Cheap, affordable and stable.
 
 ---
 
