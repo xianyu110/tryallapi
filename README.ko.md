@@ -13,7 +13,7 @@ _갱신: 2026-12-24 (Asia/Shanghai)._
 | **Chat Completions** | `https://tryallapi.com/v1/chat/completions` |
 | **요금 페이지** | [https://tryallapi.com/pricing](https://tryallapi.com/pricing) |
 | **문서** | [https://docs.tryallapi.com](https://docs.tryallapi.com/) |
-| **검증된 모델 허브(중국어)** | [https://xianyu110.github.io/tryallapi-hub/](https://xianyu110.github.io/tryallapi-hub/) |
+| **검증된 모델 허브(중국어)** | [https://doc.tryallapi.com/](https://doc.tryallapi.com/) |
 | **API 레퍼런스(Apifox)** | [https://5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn) |
 | **문의** | [문의 양식 제출](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml) |
 
@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## 문서 및 가이드
 
 - 모델 호출 가이드와 가격 메모: [docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278개 모델 검증 허브(중국어, 모델별 글 + 실제 스크린샷):** [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)
+- **278개 모델 검증 허브(중국어, 모델별 글 + 실제 스크린샷):** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
 - OpenAPI / Apifox: [5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - 뉴스 / 업데이트: [tryallapi.com/news](https://tryallapi.com/news)
 

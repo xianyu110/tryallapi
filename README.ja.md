@@ -13,7 +13,7 @@ _更新: 2026-12-24（Asia/Shanghai）。_
 | **Chat Completions** | `https://tryallapi.com/v1/chat/completions` |
 | **料金ページ** | [https://tryallapi.com/pricing](https://tryallapi.com/pricing) |
 | **ドキュメント** | [https://docs.tryallapi.com](https://docs.tryallapi.com/) |
-| **検証済みモデルハブ（中国語）** | [https://xianyu110.github.io/tryallapi-hub/](https://xianyu110.github.io/tryallapi-hub/) |
+| **検証済みモデルハブ（中国語）** | [https://doc.tryallapi.com/](https://doc.tryallapi.com/) |
 | **API リファレンス（Apifox）** | [https://5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn) |
 | **お問い合わせ** | [お問い合わせフォーム](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml) |
 
@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## ドキュメントとガイド
 
 - モデル呼び出しガイドと料金の注記：[docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278 モデル検証済みハブ（中国語、モデル別記事＋実際のスクリーンショット付き）：** [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)
+- **278 モデル検証済みハブ（中国語、モデル別記事＋実際のスクリーンショット付き）：** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
 - OpenAPI / Apifox：[5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - ニュース / 更新情報：[tryallapi.com/news](https://tryallapi.com/news)
 

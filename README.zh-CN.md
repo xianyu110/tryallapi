@@ -13,7 +13,7 @@ _更新于：2026-12-24（Asia/Shanghai）。_
 | **Chat Completions** | `https://tryallapi.com/v1/chat/completions` |
 | **价格页** | [https://tryallapi.com/pricing](https://tryallapi.com/pricing) |
 | **文档** | [https://docs.tryallapi.com](https://docs.tryallapi.com/) |
-| **实测模型汇总（中文）** | [https://xianyu110.github.io/tryallapi-hub/](https://xianyu110.github.io/tryallapi-hub/) |
+| **实测模型汇总（中文）** | [https://doc.tryallapi.com/](https://doc.tryallapi.com/) |
 | **API 参考（Apifox）** | [https://5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn) |
 | **联系** | [提交联系表单](https://github.com/xianyu110/tryallapi/issues/new?template=contact.yml) |
 
@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## 文档与指南
 
 - 模型调用指南与价格说明：[docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278 个模型实测汇总（中文，含逐模型文章与实操截图）：** [xianyu110.github.io/tryallapi-hub](https://xianyu110.github.io/tryallapi-hub/)
+- **278 个模型实测汇总（中文，含逐模型文章与实操截图）：** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
 - OpenAPI / Apifox：[5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - 新闻 / 更新：[tryallapi.com/news](https://tryallapi.com/news)
 
