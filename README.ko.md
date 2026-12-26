@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## 문서 및 가이드
 
 - 모델 호출 가이드와 가격 메모: [docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278개 모델 검증 허브(중국어, 모델별 글 + 실제 스크린샷):** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
+- **283개 모델 검증 허브(중국어, 모델별 글 + 실제 스크린샷):** [doc.tryallapi.com](https://doc.tryallapi.com/)
 - OpenAPI / Apifox: [5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - 뉴스 / 업데이트: [tryallapi.com/news](https://tryallapi.com/news)
 

@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## 文档与指南
 
 - 模型调用指南与价格说明：[docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278 个模型实测汇总（中文，含逐模型文章与实操截图）：** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
+- **283 个模型实测汇总（中文，含逐模型文章与实操截图）：** [doc.tryallapi.com](https://doc.tryallapi.com/)
 - OpenAPI / Apifox：[5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - 新闻 / 更新：[tryallapi.com/news](https://tryallapi.com/news)
 

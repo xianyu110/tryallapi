@@ -101,7 +101,7 @@ curl https://tryallapi.com/v1/chat/completions \
 ## ドキュメントとガイド
 
 - モデル呼び出しガイドと料金の注記：[docs.tryallapi.com](https://docs.tryallapi.com/)
-- **278 モデル検証済みハブ（中国語、モデル別記事＋実際のスクリーンショット付き）：** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
+- **283 モデル検証済みハブ（中国語、モデル別記事＋実際のスクリーンショット付き）：** [doc.tryallapi.com](https://doc.tryallapi.com/)
 - OpenAPI / Apifox：[5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - ニュース / 更新情報：[tryallapi.com/news](https://tryallapi.com/news)
 

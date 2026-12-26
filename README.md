@@ -101,7 +101,7 @@ Billing is typically **official list price × group multiplier**, shown in **USD
 ## Docs & guides
 
 - Model call guides and price notes: [docs.tryallapi.com](https://docs.tryallapi.com/)
-- **Verified 278-model hub (Chinese, per-model articles + live screenshots):** [xianyu110.github.io/tryallapi-hub](https://doc.tryallapi.com/)
+- **Verified 283-model hub (Chinese, per-model articles + live screenshots):** [doc.tryallapi.com](https://doc.tryallapi.com/)
 - OpenAPI / Apifox: [5oq7d57fbk.apifox.cn](https://5oq7d57fbk.apifox.cn)
 - News / updates: [tryallapi.com/news](https://tryallapi.com/news)
 
